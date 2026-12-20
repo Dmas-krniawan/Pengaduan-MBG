@@ -1,0 +1,4 @@
+{
+    "private": true,
+    "description": "Tampilan memakai Bootstrap via CDN dan public/css/app.css, jadi tidak perlu build front-end."
+}
