@@ -66,3 +66,4 @@ Aturan siapa boleh melakukan apa ada di `Laporan::AKSI` (`app/Models/Laporan.php
 - `laporan.sppg_id` disalin dari sekolah saat laporan dibuat, supaya riwayat tidak berubah jika sekolah dipindah SPPG.
 - Wali Kelas yang sudah punya laporan tidak bisa diganti role-nya; gunakan Nonaktifkan.
 - Password reset oleh Super Admin ditampilkan satu kali di pesan sukses (kosongkan isian untuk password acak).
+
