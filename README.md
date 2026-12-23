@@ -3,7 +3,7 @@
 Aplikasi pengaduan makanan MBG: Laravel 11, MySQL, Blade.
 Alur: **Wali Kelas → Admin Sekolah → Petugas Dapur**, dipantau **Super Admin (Pusat)**.
 
-## Menjalankan
+## Menjalankan.
 
 ```bash
 composer install            # lock lama dihapus; composer membuat composer.lock baru untuk Laravel 11
@@ -62,7 +62,7 @@ Aturan siapa boleh melakukan apa ada di `Laporan::AKSI` (`app/Models/Laporan.php
 
 ## Asumsi
 
-- Jadwal menu per SPPG (satu menu per tanggal), dipakai semua sekolah yang dilayani SPPG itu.
+- Jadwal menu per SPPG, dipakai semua sekolah yang dilayani SPPG itu.
 - `laporan.sppg_id` disalin dari sekolah saat laporan dibuat, supaya riwayat tidak berubah jika sekolah dipindah SPPG.
 - Wali Kelas yang sudah punya laporan tidak bisa diganti role-nya; gunakan Nonaktifkan.
 - Password reset oleh Super Admin ditampilkan satu kali di pesan sukses (kosongkan isian untuk password acak).
