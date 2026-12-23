@@ -26,7 +26,7 @@ oleh pengguna yang berhak, jadi `storage:link` tidak diperlukan. Ekstensi PHP ya
 | Wali Kelas | walikelas@mbg.test | SDN 1 Contoh |
 | Petugas Dapur | petugas@mbg.test | SPPG Contoh Palembang |
 
-Tidak ada registrasi publik. Akun lain dibuat Super Admin di menu **Kelola akun**.
+Tidak ada registrasi publik. akun lain dibuat Super Admin di menu **Kelola akun**.
 
 ## Fitur per role
 
